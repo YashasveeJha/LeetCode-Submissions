@@ -23,4 +23,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/YashasveeJha/LeetCode-Submissions/tree/master/2104-sum-of-subarray-ranges) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/YashasveeJha/LeetCode-Submissions/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
