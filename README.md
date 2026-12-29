@@ -10,11 +10,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/YashasveeJha/LeetCode-Submissions/tree/master/0011-container-with-most-water) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/YashasveeJha/LeetCode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/YashasveeJha/LeetCode-Submissions/tree/master/2104-sum-of-subarray-ranges) |
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/YashasveeJha/LeetCode-Submissions/tree/master/0011-container-with-most-water) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/YashasveeJha/LeetCode-Submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Stack
 |  |
@@ -36,4 +38,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/YashasveeJha/LeetCode-Submissions/tree/master/0010-regular-expression-matching) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/YashasveeJha/LeetCode-Submissions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
